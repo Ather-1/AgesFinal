@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+    
+    --color-BG: #f2f3f5;
+    --color-Text1: #1c1e21;
+
+    --color-org: #f5ba0b;
+
+    --color-amberr: #ed6a30;
+    
+
+}
+
+
+
+
+
+
+html, body {
+    font-family: "Nunito", sans-serif;
+    background-color: #E7E7E7;
+}
+.LRP {
+    @apply w-[95%] max-w-[1600px] mx-auto py-16;
+}
+
+.Adjust {
+    width: 95%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
